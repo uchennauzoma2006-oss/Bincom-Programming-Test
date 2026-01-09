@@ -1,6 +1,6 @@
-# Bincom Programming Test - Web App By <>Devstacks👾 (PHP + MySQL)
+# Bincom Programming Test - Web App By Uzoma Uchenna aka (</>Devstacks👾) (PHP + MySQL)
 
-This small PHP web app implements the three requested pages to work with the provided `bincom_test.sql` dataset.
+This small PHP web app implements the three requested page to work with the provided `bincom_test.sql` dataset.
 
 Files added:
 - `db.php` — mysqli database connection (edit credentials to match your local MySQL)
@@ -33,5 +33,6 @@ Notes and assumptions
   - `ward.ward_id`, `ward.ward_name`, `lga.lga_id`, `lga.lga_name`
   - `announced_pu_results.polling_unit_uniqueid`, `announced_pu_results.party_abbreviation`, `announced_pu_results.party_score`
 - If your dump uses different column names, edit the SQL queries in `api.php`, `add_polling_unit.php` and `lga.php` accordingly.
+
 
 Devstacks👾
